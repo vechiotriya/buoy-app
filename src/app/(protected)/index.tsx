@@ -2,11 +2,11 @@ import { ScrollView, View } from "react-native";
 import ProfileSection from "@/src/features/home/components/ProfileSection";
 import { SafeAreaView } from "react-native-safe-area-context";
 import DashboardCard from "@/src/features/home/components/DashboardCard";
-import MenuTab from "@/src/features/home/components/MenuTab";
 import SpendAnalysis from "@/src/components/SpendAnalysis";
 import { RecentTransactions } from "@/src/components/RecentTransactions";
 import { dashboardTabs } from "@/src/constants/constant";
 import { scale } from "@/src/utils/scale";
+import MenuTab from "@/src/components/MenuTab";
 export default function Home() {
   return (
     <SafeAreaView>

@@ -5,6 +5,7 @@ import { userApi } from '../services/userApi';
 import { transactionApi } from '../services/transactionApi';
 import { categoryApi } from '../services/categoryApi';
 import { budgetApi } from '../services/budgetApi';
+import { receiptApi } from '../services/receiptApi';
 
 const API_REDUCER_PATHS = [
   authApi.reducerPath,
@@ -12,6 +13,7 @@ const API_REDUCER_PATHS = [
   transactionApi.reducerPath,
   categoryApi.reducerPath,
   budgetApi.reducerPath,
+  receiptApi.reducerPath
 ];
 
 export const useGlobalLoading = (): boolean => {

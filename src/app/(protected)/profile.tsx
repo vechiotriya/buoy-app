@@ -96,9 +96,9 @@ const Profile = () => {
                 setShowMenu(false);
                 let imageUri;
                 if (item === "Pick from gallery") {
-                  imageUri = await pickImage();
+                  imageUri = await pickImage('profile');
                 } else if (item === "Take Photo") {
-                  imageUri = await takePhoto();
+                  imageUri = await takePhoto('profile');
                 }
                 if (imageUri) {
                   uploadProfile(imageUri);

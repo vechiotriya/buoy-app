@@ -50,6 +50,7 @@ const DashboardCard = () => {
             {nomenclature.CURRENT_BALANCE}
           </CustomText>
           <CustomText
+            id="current-balance"
             variant="bold"
             size={font.size_32}
             color={themePalette.secondaryText}

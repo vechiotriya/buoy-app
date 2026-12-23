@@ -30,7 +30,7 @@ export const dashboardTabs: Array<DashboardTabTypes> = [
     path: "/(protected)/statistics",
   },
   {
-    name: "Receipt",
+    name: "Scan",
     icon: "receipt",
     type: "MaterialIcons",
     path: "/(protected)/receipt",

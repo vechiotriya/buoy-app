@@ -9,10 +9,12 @@ interface CustomTextProps {
     color?: string;
     size?: number;
     children: string|undefined;
+    id?: string;
 }
 
 const CustomText: React.FC<CustomTextProps> = ({
     style,
+    id,
     variant = 'regular',
     color,
     size = normalize(16),
@@ -22,6 +24,7 @@ const CustomText: React.FC<CustomTextProps> = ({
 
     return (
         <Text
+            testID={id}
             style={[
                 {
                     fontFamily: variant === 'bold' ? 'poppins-bold' : 'poppins-regular',

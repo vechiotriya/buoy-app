@@ -33,12 +33,11 @@ import {
 import { normalizeError } from "@/src/utils/error";
 import { CATEGORY_MAPPING } from "@/src/features/transactions/constants";
 import { useLocalSearchParams, useRouter } from "expo-router";
-import { useDispatch } from "react-redux";
 const AddTransaction = () => {
-  const { type } = useLocalSearchParams<{ type: string }>();
-  const [amount, setAmount] = useState<string>();
-  const [comment, setComment] = useState<string>();
-  const [date, setDate] = useState<string>(createDateString(new Date()));
+  const { type,receiptAmount,receiptComments,receiptDate } = useLocalSearchParams<{ type: string, receiptAmount?:string, receiptComments?:string, receiptDate?:string}>();
+  const [amount, setAmount] = useState<string>(receiptAmount ?? "0");
+  const [comment, setComment] = useState<string>(receiptComments ?? "");
+  const [date, setDate] = useState<string>(receiptDate ?? createDateString(new Date()));
   const { themePalette } = useTheme();
   const [showDatePicker, setShowDatePicker] = useState(false);
   const [category, setCategory] = useState<string | undefined>();
@@ -50,7 +49,6 @@ const AddTransaction = () => {
     useAddCategoryMutation();
   const { data, error } = useGetCategoriesQuery({});
   const router = useRouter();
-  const dispatch = useDispatch();
   if (error) {
     console.log("API error", error);
     throw normalizeError(error as Error);

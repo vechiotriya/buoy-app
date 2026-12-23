@@ -13,7 +13,8 @@ export type DashboardTabTypes = {
     | "Feather"
     | "Ionicons"
     | "MaterialIcons";
-  path: '/(protected)/statistics'|'/(protected)/receipt'|'/(protected)/budget';
+  path?: '/(protected)/statistics'|'/(protected)/receipt'|'/(protected)/budget'|null;
+  onPress?: () => void;
 };
 
 export type KeypadIconButton = {
